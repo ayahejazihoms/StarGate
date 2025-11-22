@@ -1,0 +1,31 @@
+# ملفات بايثون المؤقتة
+*.pyc
+__pycache__/
+
+# قاعدة البيانات الافتراضية
+db.sqlite3
+
+# ملفات البيئة الافتراضية
+venv/
+.env
+
+# ملفات التغطية والاختبار
+htmlcov/
+.coverage
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ملفات static و media
+/staticfiles/
+/media/
+
+# ملفات السجلات
+*.log
+
+# إعدادات النظام
+.DS_Store
+Thumbs.db
+
+firebasee/firebase.json
